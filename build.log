@@ -1,0 +1,35 @@
+- Generating browser application bundles...
+(node:29460) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:29460) [DEP0060] DeprecationWarning: The `util._extend` API is deprecated. Please use Object.assign() instead.
+node:internal/crypto/hash:103
+  this[kHandle] = new _Hash(algorithm, xofLen, algorithmId, getHashCache());
+                  ^
+
+Error: error:0308010C:digital envelope routines::unsupported
+    at new Hash (node:internal/crypto/hash:103:19)
+    at Object.createHash (node:crypto:145:10)
+    at module.exports (C:\Users\hanna\OneDrive\Desktop\SAP-Hackathon-2021-WELLTRACK-APP-wellbeing1\node_modules\webpack\lib\util\createHash.js:135:53)
+    at NormalModule._initBuildHash (C:\Users\hanna\OneDrive\Desktop\SAP-Hackathon-2021-WELLTRACK-APP-wellbeing1\node_modules\webpack\lib\NormalModule.js:417:16)
+    at C:\Users\hanna\OneDrive\Desktop\SAP-Hackathon-2021-WELLTRACK-APP-wellbeing1\node_modules\webpack\lib\NormalModule.js:452:10
+    at C:\Users\hanna\OneDrive\Desktop\SAP-Hackathon-2021-WELLTRACK-APP-wellbeing1\node_modules\webpack\lib\NormalModule.js:323:13
+    at C:\Users\hanna\OneDrive\Desktop\SAP-Hackathon-2021-WELLTRACK-APP-wellbeing1\node_modules\loader-runner\lib\LoaderRunner.js:367:11
+    at C:\Users\hanna\OneDrive\Desktop\SAP-Hackathon-2021-WELLTRACK-APP-wellbeing1\node_modules\loader-runner\lib\LoaderRunner.js:172:11
+    at loadLoader (C:\Users\hanna\OneDrive\Desktop\SAP-Hackathon-2021-WELLTRACK-APP-wellbeing1\node_modules\loader-runner\lib\loadLoader.js:32:11)
+    at iteratePitchingLoaders (C:\Users\hanna\OneDrive\Desktop\SAP-Hackathon-2021-WELLTRACK-APP-wellbeing1\node_modules\loader-runner\lib\LoaderRunner.js:169:2)
+    at iteratePitchingLoaders (C:\Users\hanna\OneDrive\Desktop\SAP-Hackathon-2021-WELLTRACK-APP-wellbeing1\node_modules\loader-runner\lib\LoaderRunner.js:165:10)
+    at C:\Users\hanna\OneDrive\Desktop\SAP-Hackathon-2021-WELLTRACK-APP-wellbeing1\node_modules\loader-runner\lib\LoaderRunner.js:176:18
+    at loadLoader (C:\Users\hanna\OneDrive\Desktop\SAP-Hackathon-2021-WELLTRACK-APP-wellbeing1\node_modules\loader-runner\lib\loadLoader.js:47:3)
+    at iteratePitchingLoaders (C:\Users\hanna\OneDrive\Desktop\SAP-Hackathon-2021-WELLTRACK-APP-wellbeing1\node_modules\loader-runner\lib\LoaderRunner.js:169:2)
+    at runLoaders (C:\Users\hanna\OneDrive\Desktop\SAP-Hackathon-2021-WELLTRACK-APP-wellbeing1\node_modules\loader-runner\lib\LoaderRunner.js:365:2)
+    at NormalModule.doBuild (C:\Users\hanna\OneDrive\Desktop\SAP-Hackathon-2021-WELLTRACK-APP-wellbeing1\node_modules\webpack\lib\NormalModule.js:295:3) {
+  opensslErrorStack: [
+    'error:03000086:digital envelope routines::initialization error',
+    'error:0308010C:digital envelope routines::unsupported'
+  ],
+  library: 'digital envelope routines',
+  reason: 'unsupported',
+  code: 'ERR_OSSL_EVP_UNSUPPORTED'
+}
+
+Node.js v24.14.0
